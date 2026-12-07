@@ -37,6 +37,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python/).
 * [yieldwatch](https://yieldwatch.net/) Track your Yield Farming and Liquidity Pool performance on BNB Smart Chain.
 * [BSC Ecosystem](https://github.com/bnb-chain/bsc-ecosystem)
 * [BSC Snapshots](https://github.com/bnb-chain/bsc-snapshots) – Snapshots of BNB Smart Chain full nodes for faster synchronization.
+* [TokenRadar](https://github.com/xgbtxy/tokenradar): Zero-dependency AI FinOps calculator, 80/20 LLM router, stdio MCP server, and browser-side BNB Smart Chain (BEP20 USDT/USDC) receipt verifier using 7-endpoint hedged public BSC JSON-RPC failover.
 
 
 ### Analytics
