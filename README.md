@@ -104,4 +104,4 @@ The BNB Chain ecosystem is expanding with toolkits that integrate AI and blockch
 ### Example hub
 * [Example hub](https://github.com/bnb-chain/example-hub) - A hub of frontend, agent kits, and smart contract examples for BNB Chain developers. Build and innovate with ready-to-use resources.
 ### OursMeme Agent Skills & MCP
-* [OursMeme Agent Skills & MCP](https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills) - Permissionless 0-fee perp launchpad on BNB Chain where anyone can launch their own BTC/ETH/Gold perp market in minutes and route fees to holders/LPs/creators; provides 48 general MCP tools, 50 dedicated Binance Agentic Wallet (`baw`) MCP tools, and non-custodial `SubaccountRouter` automation.
+* [OursMeme Agent Skills & MCP](https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills) - Permissionless perpetual DEX and launchpad on BNB Chain across 11 Pyth feeds (BTC, ETH, SOL, BNB, HYPE, 24/7 Gold XAU, Silver XAG, and more) with 0.02% OI-balancing / 0.035% standard fees, 0% profit haircut, zero-lockup LP shares, OpenAPI 3.1, 48/50 remote MCP tools, and non-custodial `SubaccountRouter` session caps.
