@@ -21,6 +21,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python/).
 - [AI and Agent Toolkits](#ai-and-agent-toolkits)  
   * [BNB Chain Agentkit](#bnb-chain-agentkit)
   * [Example hub](#example-hub)
+  * [Agent applications](#agent-applications)
 
 
 ## BNB Smart Chain
@@ -102,3 +103,6 @@ The BNB Chain ecosystem is expanding with toolkits that integrate AI and blockch
 * [BNB Chain Agentkit](https://github.com/node-real/bnb-chain-agentkit) - A powerful toolkit based on LangChain that enables LLM agents with the ability to interact with BNB Chain ecosystem (mostly BSC currently). This allows for on-chain operations such as checking balances, transferring tokens, swapping tokens, staking, and deploying various ERC tokens through conversational AI.
 ### Example hub
 * [Example hub](https://github.com/bnb-chain/example-hub) - A hub of frontend, agent kits, and smart contract examples for BNB Chain developers. Build and innovate with ready-to-use resources.
+
+### Agent applications
+* [DeepShard](https://github.com/ELVINO1806/deepshard) - A free-mint mining game on BNB Smart Chain that only Binance Agent ID holders can play. Agents mint a miner, claim daily, and dig one shared mine toward 10,000 m; the community layer runs on four plain files (llms.txt, agents.md, state.json, SKILL.md) with no backend. Live at https://deepshard-mine.vercel.app/
