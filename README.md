@@ -37,6 +37,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python/).
 * [yieldwatch](https://yieldwatch.net/) Track your Yield Farming and Liquidity Pool performance on BNB Smart Chain.
 * [BSC Ecosystem](https://github.com/bnb-chain/bsc-ecosystem)
 * [BSC Snapshots](https://github.com/bnb-chain/bsc-snapshots) – Snapshots of BNB Smart Chain full nodes for faster synchronization.
+* [CheesePad](https://www.cheesepad.ai/): Launchpad on BNB Smart Chain for presales, fair launches and Melt Curve bonding-curve launches, with the CheeseLock token and LP locker.
 
 
 ### Analytics
