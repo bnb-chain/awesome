@@ -37,6 +37,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python/).
 * [yieldwatch](https://yieldwatch.net/) Track your Yield Farming and Liquidity Pool performance on BNB Smart Chain.
 * [BSC Ecosystem](https://github.com/bnb-chain/bsc-ecosystem)
 * [BSC Snapshots](https://github.com/bnb-chain/bsc-snapshots) – Snapshots of BNB Smart Chain full nodes for faster synchronization.
+* [Holosol](https://holosol.xyz/) - Pay-per-call BNB Smart Chain JSON-RPC (`https://holosol.xyz/evm/bnb`) over x402 v2 with up to 500k-block `eth_getLogs` and no API keys.
 
 
 ### Analytics
