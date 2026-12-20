@@ -37,6 +37,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python/).
 * [yieldwatch](https://yieldwatch.net/) Track your Yield Farming and Liquidity Pool performance on BNB Smart Chain.
 * [BSC Ecosystem](https://github.com/bnb-chain/bsc-ecosystem)
 * [BSC Snapshots](https://github.com/bnb-chain/bsc-snapshots) – Snapshots of BNB Smart Chain full nodes for faster synchronization.
+* [Bitpont](https://www.bitpont.com/swap/bnb/bnb/usdc/): Preview BNB to USDC swaps on BNB Smart Chain, including fees and the minimum amount received.
 
 
 ### Analytics
