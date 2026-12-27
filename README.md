@@ -98,6 +98,8 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python/).
 
 The BNB Chain ecosystem is expanding with toolkits that integrate AI and blockchain technology, enabling developers to build innovative applications.
 
+* [Sato Agent](https://github.com/satohubai/sato-agent): Turns command or MCP agents into onchain agents for token swaps and transfers on BNB Smart Chain within owner-set limits.
+
 ### BNB Chain Agentkit 
 * [BNB Chain Agentkit](https://github.com/node-real/bnb-chain-agentkit) - A powerful toolkit based on LangChain that enables LLM agents with the ability to interact with BNB Chain ecosystem (mostly BSC currently). This allows for on-chain operations such as checking balances, transferring tokens, swapping tokens, staking, and deploying various ERC tokens through conversational AI.
 ### Example hub
