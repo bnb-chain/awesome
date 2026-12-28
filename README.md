@@ -102,3 +102,4 @@ The BNB Chain ecosystem is expanding with toolkits that integrate AI and blockch
 * [BNB Chain Agentkit](https://github.com/node-real/bnb-chain-agentkit) - A powerful toolkit based on LangChain that enables LLM agents with the ability to interact with BNB Chain ecosystem (mostly BSC currently). This allows for on-chain operations such as checking balances, transferring tokens, swapping tokens, staking, and deploying various ERC tokens through conversational AI.
 ### Example hub
 * [Example hub](https://github.com/bnb-chain/example-hub) - A hub of frontend, agent kits, and smart contract examples for BNB Chain developers. Build and innovate with ready-to-use resources.
+- [Ours v1](https://ours.meme) - Permissionless perpetual DEX (5 Pyth markets: BTC, ETH, BNB, SOL, 24/7 XAU Gold) & AI Agent MCP/Skills ecosystem on BNB Smart Chain Mainnet (chainId 56). ([Contracts](https://github.com/oursmemeg-dev/ours-contracts), [MCP](https://github.com/oursmemeg-dev/ours-mcp))
