@@ -5,6 +5,7 @@ A curated list of awesome projects in BNB Chain Ecosystem.
 Inspired by [awesome-python](https://github.com/vinta/awesome-python/).
 
 - [BNB Smart Chain](#bnb-smart-chain)
+  * [Wallets](#wallets)
   * [SDK](#sdk)
   * [Tools](#tools)
   * [Analytics](#analytics)
@@ -24,6 +25,10 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python/).
 
 
 ## BNB Smart Chain
+
+### Wallets
+
+* [Fluid](https://fluidwallet.dpdns.org/): Free, open-source, non-custodial, seed-phrase-only multi-chain wallet with BNB Smart Chain support, cross-chain swaps and Lightning, and legally-minimal-KYC ramps.
 
 ### SDK
 
